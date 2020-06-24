@@ -8,3 +8,7 @@ test-matomo_db_1    docker-entrypoint.sh --max ...   Up      3306/tcp
 
 
 ```
+
+## Login to database
+
+` docker exec -it test-matomo_db_1 bash `
